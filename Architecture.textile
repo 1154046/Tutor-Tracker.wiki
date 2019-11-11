@@ -26,11 +26,11 @@ There are some key requirements and system constraints that have a significant b
 
 **2.1  Server side**
 
-Tutor tracker will be hosted on a web server. Since this is a web based application, the underlying client OS can be any computer or mobile operating system (Linux, MAC, Windows and Android). Ionic as a framework, takes care of tasks such as browser difference and client/server communication hence all communication with client has to comply with public TCP/IP communication protocol standards.
+Tutor tracker will be hosted on a web server. Since this is a web based application, the underlying client OS can be any mobile operating system (IOS and Android). Ionic as a framework, takes care of tasks such as browser difference and client/server communication hence all communication with client has to comply with public TCP/IP communication protocol standards.
 
 **2.2  Client side**
 
-Users will be able to access tutor tracker only online. Initially, this will be hosted as a standalone application but may later be integrated with other university systems. Clients/users are expected to use a modern web browser such as Mozilla Firefox 10, Internet Explorer 9, Google Chrome, or Safari to get full user experience.
+Users will be able to access tutor tracker only online. Initially, this will be hosted as a standalone application but may later be integrated with other university systems. Clients/users are encouraged to use some of the latest versions of android and ios to achieve full user experience.
 
 **2.3  Persistence**
 All the data will be saved in the remote server.
