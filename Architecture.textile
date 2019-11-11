@@ -47,8 +47,8 @@ The system performance depends on available hardware, network and internet conne
 **2.6  Development tools**
 The project incorporates many development tools.
 
-Programming:anglar js Ionic Framework.
-Database:Real-time Firebase server.
+Programming: anglar js Ionic Framework.
+Database: Real-time Firebase server.
 Diagrams: draw.io
 Schedule: taiga.io
 
