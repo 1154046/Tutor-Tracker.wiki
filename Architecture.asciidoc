@@ -63,7 +63,7 @@ It elaborates the run time behavior of the system. The Activity diagram illustra
 
 Activity diagram:
 
-image::https://github.com/1154046/Tutor-Tracker/tree/master/Wiki_Images/Activity_Diagram.png[ ]
+[[https:https://github.com/1154046/Tutor-Tracker/tree/master/Wiki_Images/Activity_Diagram.png|alt=octocat]]
 
 **5.  Development View**
 
