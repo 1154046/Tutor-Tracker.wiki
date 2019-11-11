@@ -55,7 +55,7 @@ Schedule: taiga.io
 **3.  Architecturally Significant Use Cases**
 
 Use Case Diagram:
-![](https://github.com/MKLThabo/Tutor_Tracker_Django/blob/master/Use%20case%20diagram.png)
+![](https://github.com/1154046/Tutor-Tracke/blob/master/Use%20case%20diagram.png)
 
 **4.  Process view**
 
@@ -63,7 +63,7 @@ It elaborates the run time behavior of the system. The Activity diagram illustra
 
 Activity diagram:
 
-![](https://github.com/MKLThabo/Tutor_Tracker_Django/blob/master/Activity%20diagram.png)
+![](https://github.com/1154046/Tutor-Tracker/blob/master/Wiki_Images/Activity_Diagram.png)
 
 **5.  Development View**
 
