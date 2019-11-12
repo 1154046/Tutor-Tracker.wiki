@@ -70,7 +70,7 @@ Activity diagram:
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
 Component Diagram:
-!https://github.com/1154046/Tutor-Tracker/blob/master/ComponentDiagramCorrected.PNG!
+!https://github.com/1154046/Tutor-Tracker/blob/master/Wiki/ComponentDiagramCorrected.PNG!
 
 **6.  Physical View**
 
