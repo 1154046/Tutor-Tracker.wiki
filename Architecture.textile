@@ -55,7 +55,7 @@ Schedule: taiga.io
 **3.  Architecturally Significant Use Cases**
 
 Use Case Diagram:
-![](https://github.com/1154046/Tutor-Tracke/blob/master/Use%20case%20diagram.png)
+
 
 **4.  Process view**
 
@@ -63,11 +63,7 @@ It elaborates the run time behavior of the system. The Activity diagram illustra
 
 Activity diagram:
 
-!https://github.com/1154046/Tutor-Tracker/blob/master/Wiki_Images/Activity_Diagram.png!
-
-
-(https://user-images.githubusercontent.com/48084216/68580161-71cef380-047e-11ea-9e8d-691b51974825.png)
-
+![](https://github.com/1154046/Tutor-Tracker/blob/master/ActivityDiagramCorrected.PNG)
 
 **5.  Development View**
 
