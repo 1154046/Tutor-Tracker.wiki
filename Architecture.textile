@@ -78,6 +78,6 @@ A deployment diagram is shown below to visualize the software to hardware implem
 
 Deployment diagram:
 
-![](https://github.com/MKLThabo/Tutor_Tracker/blob/master/wiki/wiki/Untitled%20Diagram(4).png)
+!https://github.com/1154046/Tutor-Tracker/blob/master/DeploymentDiagramCorrected.PNG!
 
 
