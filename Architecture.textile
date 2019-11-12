@@ -70,7 +70,7 @@ Activity diagram:
 The figure below is a component diagram. It shows the system’s physical structure and pays attention to the system’s components and how they relate.
 
 Component Diagram:
-![](https://github.com/MKLThabo/Tutor_Tracker_Django/blob/master/dd.png)
+!https://github.com/1154046/Tutor-Tracker/blob/master/component%20diagram.pdf!
 
 **6.  Physical View**
 
