@@ -78,7 +78,7 @@ A deployment diagram is shown below to visualize the software to hardware implem
 
 Deployment diagram:
 
-!https://github.com/1154046/Tutor-Tracker/blob/master/DeploymentDiagramCorrected.PNG!
+!https://github.com/1154046/Tutor-Tracker/blob/master/Wiki/DeploymentDiagramCorrected.PNG!
 
 Class diagram
 
