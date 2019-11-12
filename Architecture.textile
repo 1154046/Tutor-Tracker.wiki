@@ -81,4 +81,6 @@ Deployment diagram:
 
 !https://github.com/1154046/Tutor-Tracker/blob/master/DeploymentDiagramCorrected.PNG!
 
+Class diagram
 
+!https://github.com/1154046/Tutor-Tracker/blob/master/Wiki/Class%20DiagramCorrected.png!
