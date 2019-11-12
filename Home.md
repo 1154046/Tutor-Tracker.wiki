@@ -26,10 +26,12 @@ The application that ease the lives of tutors and lectures. Tutors will be able 
 
 1.A user is able to create an account.
 2.A user is able to login.
+
 **Version 2**
 
 1.A lecturer is able to add courses.
 2.A tutor is able to create timetable.
+
 **Version 3**
 
 1.A user can edit profile.
