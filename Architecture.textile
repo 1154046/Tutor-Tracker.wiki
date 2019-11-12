@@ -56,7 +56,7 @@ Schedule: taiga.io
 
 Use Case Diagram:
 
-!https://github.com/1154046/Tutor-Tracker/blob/master/useCase2.png!
+!https://github.com/1154046/Tutor-Tracker/blob/master/Wiki/userCaseCorrected.png!
 
 **4.  Process view**
 
