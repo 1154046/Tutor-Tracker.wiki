@@ -63,8 +63,7 @@ Use Case Diagram:
 It elaborates the run time behavior of the system. The Activity diagram illustrates the tutor tracker organized as executable processes. Processes exist to exist to capture, retain and organize tutor information, as would be specified by the tutor.
 
 Activity diagram:
-
-!https://github.com/1154046/Tutor-Tracker/blob/master/Wiki_Images/Activity%20Diagram.png!
+!https://github.com/1154046/Tutor-Tracker/blob/master/Wiki/ActivityDiagramCorrected.PNG!
 
 **5.  Development View**
 
